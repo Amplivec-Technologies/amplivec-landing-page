@@ -73,6 +73,10 @@ footer a:hover {
 
 .btn-light:focus-visible,
 .product-link:focus-visible,
+.contact-form .form-check-input:focus-visible,
+.contact-legal a:focus-visible,
+.legal-document a:focus-visible,
+footer nav a:focus-visible,
 .values-slider .carousel-indicators button:focus-visible {
 	outline: 2px solid var(--brand-accent);
 	outline-offset: 0.125rem;
@@ -200,6 +204,10 @@ footer a:hover {
 	scroll-margin-top: 5rem;
 }
 
+.contact-form textarea {
+	resize: none;
+}
+
 .contact-form .form-control.is-invalid,
 .contact-form .form-control:focus {
 	border-color: var(--brand-accent);
@@ -216,4 +224,44 @@ footer a:hover {
 	padding: 0.75rem 1rem;
 	border-radius: 1rem;
 	background: var(--brand-night);
+}
+
+.contact-form .form-check-input {
+	background-color: var(--brand-black);
+	border-color: var(--brand-cloud);
+}
+
+.contact-form .form-check-input:checked {
+	background-color: var(--brand-primary);
+}
+
+.contact-form .form-check-input.is-invalid,
+.contact-form .form-check-input:focus {
+	border-color: var(--brand-accent);
+}
+
+.contact-form .form-check-input:focus {
+	box-shadow: none;
+}
+
+.contact-form .form-check-input.is-invalid~.form-check-label {
+	color: var(--brand-white);
+}
+
+.contact-legal a,
+.legal-document a,
+footer nav a {
+	color: var(--brand-white);
+	text-decoration: underline;
+	text-underline-offset: 0.15em;
+}
+
+.contact-legal a:hover,
+.legal-document a:hover {
+	color: var(--brand-accent);
+}
+
+.legal-document {
+	max-width: 48rem;
+	overflow-wrap: anywhere;
 }

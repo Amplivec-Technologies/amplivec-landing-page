@@ -5,10 +5,12 @@ const submissionStatus = document.querySelector("#contact-status");
 
 function validateField(field) {
 	const value = field.value.trim();
-	const feedback = document.getElementById(field.getAttribute("aria-describedby"));
+	const feedback = document.getElementById(`${field.id}-error`);
 	let message = "";
 
-	if (!value) {
+	if (field.type === "checkbox" && !field.checked) {
+		message = "Marcá esta casilla para enviar la consulta.";
+	} else if (!value) {
 		message = "Completá este campo.";
 	} else if (field.validity.typeMismatch) {
 		message = "Ingresá un mail válido, por ejemplo nombre@ejemplo.com.";
