@@ -34,14 +34,11 @@ body {
 	display: block;
 	width: auto;
 	max-width: 100%;
-}
-
-.brand-logo-nav {
 	height: 2.5rem;
 }
 
-.brand-logo-footer {
-	height: 2rem;
+.site-footer {
+	padding-block-end: 100px;
 }
 
 .text-white-50 {
@@ -55,6 +52,18 @@ footer a {
 
 footer a:hover {
 	text-decoration: underline;
+}
+
+.footer-contact a {
+	color: var(--brand-pale);
+}
+
+.footer-contact a:hover {
+	color: var(--brand-accent);
+}
+
+.footer-email:hover {
+	text-decoration: none;
 }
 
 /* Presentación y secciones principales */
@@ -76,7 +85,7 @@ footer a:hover {
 .contact-form .form-check-input:focus-visible,
 .contact-legal a:focus-visible,
 .legal-document a:focus-visible,
-footer nav a:focus-visible,
+footer a:focus-visible,
 .values-slider .carousel-indicators button:focus-visible {
 	outline: 2px solid var(--brand-accent);
 	outline-offset: 0.125rem;
