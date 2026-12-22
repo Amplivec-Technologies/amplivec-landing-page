@@ -5,7 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Amplivec Technologies</title>
-  <meta name="description" content="Creamos herramientas para gestionar información.">
+  <meta name="description"
+    content="Productos propios, soluciones a medida, investigación y divulgación científica.">
   <meta name="keywords" content="software, tecnología, SaaS">
   <meta name="author" content="Amplivec Technologies">
 
@@ -22,18 +23,19 @@
   <div data-include="partials/navbar.html"></div>
 
   <main>
-    <header class="hero full-screen" id="home">
-      <div class="container">
+    <header class="hero full-screen py-5" id="home">
+      <div class="container text-center">
         <div class="row justify-content-center">
           <div class="col-lg-10">
-            <h1 class="display-4 fw-bold lh-sm mb-4 text-center">
+            <h1 class="display-4 fw-bold lh-sm mb-3">
               Amplificando <span class="accent-text">soluciones</span> tecnológicas.
             </h1>
-            <div class="d-flex justify-content-center gap-3 mb-4">
-              <a href="#values" class="btn btn-light btn-lg rounded-pill px-4">
-                Unite a nuestro equipo
-              </a>
-            </div>
+            <p class="section-subtitle lead mx-auto mb-4">
+              Somos un ecosistema de desarrolladores, ingenieros, diseñadores e investigadores.
+            </p>
+            <a href="#values" class="btn btn-light btn-lg rounded-pill px-4">
+              Unite a nuestro equipo
+            </a>
           </div>
         </div>
       </div>
@@ -47,9 +49,7 @@
             Una comunidad para construir ideas reales
           </h2>
           <p class="section-subtitle mx-auto mb-0">
-            Transformamos ideas en herramientas para gestionar información, implementándolas
-            haciendo uso libre de la marca Amplivec para compartir avances, novedades y ganar
-            experiencia.
+            Transformamos ideas en herramientas para gestionar información.
           </p>
         </div>
 
@@ -74,9 +74,10 @@
               </div>
               <h3 class="h4">Proyectos abiertos o comerciales</h3>
               <p class="text-secondary mb-0">
+                Promovemos el desarrollo y la difusión de herramientas gratuitas de código
+                abierto, y divulgamos sus usos para que más personas puedan aprovecharlas.
+                También podés desarrollar un producto comercial dentro del ecosistema.
                 Si decidís monetizar tu sistema, las ganancias te pertenecen por completo.
-                Si prefierís publicar herramientas gratuitas o de código abierto, también podés
-                hacerlo para ganar visibilidad y posicionamiento.
               </p>
             </div>
           </div>
@@ -88,47 +89,67 @@
       <div class="container py-lg-4">
         <div class="mb-5 text-center">
           <span class="text-primary fw-semibold text-uppercase small">Productos</span>
-          <h2 class="section-title display-6 mt-2">Productos en desarrollo</h2>
+          <h2 class="section-title display-6 mt-2">Soluciones en práctica</h2>
           <p class="section-subtitle mx-auto mt-3 mb-0">
-            Actualmente tenemos productos en desarrollo activo como parte de nuestra etapa de
-            fundación inicial.
+            Ofrecemos productos propios y desarrollamos soluciones a medida.
           </p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-lg-4">
-            <div class="card main-card p-4">
-              <div class="product-icon mb-4"><i class="bi bi-people" aria-hidden="true"></i></div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+          <div class="col">
+            <article class="card main-card p-4">
+              <div class="product-icon mb-3"><i class="bi bi-people" aria-hidden="true"></i></div>
               <h3 class="h4">Membriana</h3>
-              <p class="text-secondary mb-0">
-                Sistema de gestión de membresías diseñado para realizar el seguimiento de los
-                miembros y administrar pagos de afiliados.
+              <p class="text-secondary mb-3">
+                Sistema para administrar membresías, gestionar el registro de miembros y hacer
+                el seguimiento de pagos y vencimientos.
               </p>
-            </div>
+              <a class="btn btn-outline-light product-link rounded-pill px-3 mt-auto gap-2"
+                href="https://github.com/mrmalvicino/membriana" target="_blank"
+                rel="noopener noreferrer" aria-label="Código de Membriana (nueva pestaña)">
+                <i class="bi bi-code-slash" aria-hidden="true"></i>
+                <span>Código</span>
+              </a>
+            </article>
           </div>
 
-          <div class="col-lg-4">
-            <div class="card main-card p-4">
-              <div class="product-icon mb-4"><i class="bi bi-box-seam" aria-hidden="true"></i></div>
-              <h3 class="h4">Meeni ERP</h3>
-              <p class="text-secondary mb-0">
-                Software de gestión empresarial para control de stock, cotizaciones, seguimiento
-                de transacciones y soporte contable.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-4">
-            <div class="card main-card p-4">
-              <div class="product-icon mb-4">
-                <i class="bi bi-soundwave" aria-hidden="true"></i>
+          <div class="col">
+            <article class="card main-card p-4">
+              <div class="product-icon mb-3">
+                <i class="bi bi-chat-dots" aria-hidden="true"></i>
               </div>
-              <h3 class="h4">Intelligeent</h3>
-              <p class="text-secondary mb-0">
-                Analizador de espectro de audio con filtrado configurable por bandas y funciones de
-                procesamiento de señales.
+              <h3 class="h4">FísicaMente</h3>
+              <p class="text-secondary mb-3">
+                Tutor conversacional de código abierto que usa inteligencia artificial para
+                acompañar la enseñanza y el aprendizaje de la física con preguntas guiadas.
               </p>
-            </div>
+              <a class="btn btn-outline-light product-link rounded-pill px-3 mt-auto gap-2"
+                href="https://fisicamente.amplivec.com/" target="_blank"
+                rel="noopener noreferrer" aria-label="Abrir FísicaMente (nueva pestaña)">
+                <i class="bi bi-eye" aria-hidden="true"></i>
+                <span>Abrir</span>
+              </a>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card main-card p-4">
+              <div class="product-icon mb-3">
+                <i class="bi bi-house-check" aria-hidden="true"></i>
+              </div>
+              <h3 class="h4">deCauciones</h3>
+              <p class="text-secondary mb-3">
+                Cotizador web de seguros de caución para alquileres de vivienda.
+                Permite estimar el costo, comparar formas de pago y contactarse con un asesor
+                mediante un formulario.
+              </p>
+              <a class="btn btn-outline-light product-link rounded-pill px-3 mt-auto gap-2"
+                href="https://decauciones.com/" target="_blank" rel="noopener noreferrer"
+                aria-label="Abrir deCauciones (nueva pestaña)">
+                <i class="bi bi-eye" aria-hidden="true"></i>
+                <span>Abrir</span>
+              </a>
+            </article>
           </div>
         </div>
       </div>
@@ -140,36 +161,31 @@
           <span class="text-primary fw-semibold text-uppercase small">
             Misión, visión, valores
           </span>
-          <h2 class="section-title display-6 mt-2">Una iniciativa para impulsar soluciones</h2>
-          <p class="section-subtitle mx-auto mt-3 mb-0">
-            Nuestro objetivo no es imponer un modelo, sino ofrecer una plataforma para construir.
-            Buscamos formar una comunidad de ingenieros y programadores donde la monetización sea
-            una posibilidad.
-          </p>
+          <h2 class="section-title display-6 mt-2">Lo que nos guía</h2>
         </div>
 
         <div class="row g-4 align-items-stretch mb-5">
-          <div class="col-12 col-lg-6">
+          <div class="col-12 col-md-6">
             <div class="card main-card p-4">
               <h3 class="h5 d-flex align-items-center gap-2">
                 <i class="bi bi-bullseye text-primary" aria-hidden="true"></i> Misión
               </h3>
               <p class="text-secondary mb-0">
-                Transformar ideas en soluciones de software para ganar visibilidad, experiencia y
-                crecimiento profesional.
+                Impulsar el desarrollo tecnológico mediante productos propios y soluciones a
+                medida, y generar conocimiento a través de la investigación y la divulgación
+                científica.
               </p>
             </div>
           </div>
 
-          <div class="col-12 col-lg-6">
+          <div class="col-12 col-md-6">
             <div class="card main-card p-4">
               <h3 class="h5 d-flex align-items-center gap-2">
                 <i class="bi bi-binoculars text-primary" aria-hidden="true"></i> Visión
               </h3>
               <p class="text-secondary mb-0">
-                Consolidar una organización autosuficiente que desarrolle productos escalables y
-                preserve la libertad de los desarrolladores para definir sus modelos de
-                distribución.
+                Consolidar un ecosistema multidisciplinario que conecte la actividad académica,
+                científica y profesional para llevar conocimiento e ideas a la práctica.
               </p>
             </div>
           </div>
@@ -181,8 +197,7 @@
 
         <div class="row justify-content-center">
           <div class="col-12 col-lg-8">
-            <div id="aboutValuesCarousel" class="carousel slide values-slider pb-5"
-              data-bs-ride="carousel" data-bs-interval="3500">
+            <div id="aboutValuesCarousel" class="carousel slide values-slider pb-4">
               <div class="carousel-inner">
                 <div class="carousel-item active">
                   <div class="card main-card p-4">
@@ -215,7 +230,19 @@
                     </div>
                     <h4 class="h5">Cultura académica</h4>
                     <p class="text-secondary mb-0">
-                      Rigor técnico y divulgación del conocimiento.
+                      Aprendizaje continuo, pensamiento crítico y rigor técnico.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="carousel-item">
+                  <div class="card main-card p-4">
+                    <div class="icon-wrap mb-3">
+                      <i class="bi bi-journal-text" aria-hidden="true"></i>
+                    </div>
+                    <h4 class="h5">Investigación y divulgación científica</h4>
+                    <p class="text-secondary mb-0">
+                      Investigamos, documentamos y compartimos hallazgos en un lenguaje accesible.
                     </p>
                   </div>
                 </div>
@@ -259,17 +286,19 @@
 
               <div class="carousel-indicators position-static mb-0 mx-0 mt-4">
                 <button type="button" data-bs-target="#aboutValuesCarousel" data-bs-slide-to="0"
-                  class="active" aria-current="true" aria-label="Valor 1"></button>
+                  class="active" aria-current="true" aria-label="Transparencia"></button>
                 <button type="button" data-bs-target="#aboutValuesCarousel" data-bs-slide-to="1"
-                  aria-label="Valor 2"></button>
+                  aria-label="Estructura colaborativa"></button>
                 <button type="button" data-bs-target="#aboutValuesCarousel" data-bs-slide-to="2"
-                  aria-label="Valor 3"></button>
+                  aria-label="Cultura académica"></button>
                 <button type="button" data-bs-target="#aboutValuesCarousel" data-bs-slide-to="3"
-                  aria-label="Valor 4"></button>
+                  aria-label="Investigación y divulgación científica"></button>
                 <button type="button" data-bs-target="#aboutValuesCarousel" data-bs-slide-to="4"
-                  aria-label="Valor 5"></button>
+                  aria-label="Cultura de código abierto"></button>
                 <button type="button" data-bs-target="#aboutValuesCarousel" data-bs-slide-to="5"
-                  aria-label="Valor 6"></button>
+                  aria-label="Capitalización"></button>
+                <button type="button" data-bs-target="#aboutValuesCarousel" data-bs-slide-to="6"
+                  aria-label="Posicionamiento distintivo"></button>
               </div>
             </div>
           </div>
