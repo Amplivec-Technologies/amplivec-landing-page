@@ -179,3 +179,41 @@ footer a:hover {
 	height: 0.7rem;
 	border-radius: 999px;
 }
+
+/* Formulario de contacto */
+
+.contact-card {
+	color: var(--brand-white);
+	--bs-form-invalid-color: var(--brand-accent);
+	--bs-form-invalid-border-color: var(--brand-accent);
+}
+
+.contact-card:hover {
+	transform: none;
+}
+
+.contact-form .form-control {
+	color: var(--brand-white);
+	background-color: var(--brand-black);
+	border-color: var(--brand-cloud);
+	border-radius: 1rem;
+	scroll-margin-top: 5rem;
+}
+
+.contact-form .form-control.is-invalid,
+.contact-form .form-control:focus {
+	border-color: var(--brand-accent);
+}
+
+.contact-form .form-control:focus {
+	box-shadow: none;
+	outline: 2px solid var(--brand-accent);
+	outline-offset: 0.125rem;
+}
+
+.contact-status:not(:empty) {
+	margin-top: 1rem;
+	padding: 0.75rem 1rem;
+	border-radius: 1rem;
+	background: var(--brand-night);
+}
