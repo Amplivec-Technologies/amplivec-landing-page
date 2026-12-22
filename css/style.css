@@ -1,3 +1,19 @@
+@font-face {
+	font-family: "Manrope";
+	src: url("../fonts/manrope/manrope-latin.woff2") format("woff2");
+	font-style: normal;
+	font-weight: 200 800;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Inter";
+	src: url("../fonts/inter/inter-latin.woff2") format("woff2");
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
 html {
 	scroll-behavior: smooth;
 }
@@ -5,6 +21,16 @@ html {
 body {
 	color: var(--brand-white);
 	background: linear-gradient(90deg, var(--brand-black), var(--brand-dark), var(--brand-black));
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.section-subtitle {
+	font-family: var(--font-heading);
 }
 
 .full-screen {
@@ -146,6 +172,7 @@ footer a:focus-visible,
 .section-subtitle {
 	color: var(--brand-pale);
 	max-width: 780px;
+	font-weight: 500;
 }
 
 /* Tarjetas e iconos */

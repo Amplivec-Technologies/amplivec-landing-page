@@ -1,4 +1,8 @@
 :root {
+	--font-heading: "Manrope", var(--bs-font-sans-serif);
+	--font-body: "Inter", var(--bs-font-sans-serif);
+	--bs-body-font-family: var(--font-body);
+
 	--brand-white: #edeee8;
 	--brand-pale: rgba(237, 238, 232, 0.7);
 	--brand-shine: rgba(237, 238, 232, 0.05);
