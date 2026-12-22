@@ -72,7 +72,7 @@ footer a:hover {
 	--bs-btn-color: var(--brand-black);
 	--bs-btn-bg: var(--brand-white);
 	--bs-btn-border-color: var(--brand-white);
-	--bs-btn-hover-color: var(--brand-black);
+	--bs-btn-hover-color: var(--brand-white);
 	--bs-btn-hover-bg: var(--brand-accent);
 	--bs-btn-hover-border-color: var(--brand-accent);
 	--bs-btn-active-color: var(--brand-black);
@@ -97,9 +97,15 @@ footer a:focus-visible,
 	color: var(--brand-white);
 }
 
-.hero .container {
+.hero .container-fluid {
 	position: relative;
 	z-index: 1;
+	container-type: inline-size;
+}
+
+.hero-title {
+	font-size: 8cqi;
+	white-space: nowrap;
 }
 
 .accent-text {
@@ -166,7 +172,7 @@ footer a:focus-visible,
 .product-link {
 	--bs-btn-color: var(--brand-white);
 	--bs-btn-border-color: var(--brand-cloud);
-	--bs-btn-hover-color: var(--brand-black);
+	--bs-btn-hover-color: var(--brand-white);
 	--bs-btn-hover-bg: var(--brand-accent);
 	--bs-btn-hover-border-color: var(--brand-accent);
 	--bs-btn-active-color: var(--brand-black);
