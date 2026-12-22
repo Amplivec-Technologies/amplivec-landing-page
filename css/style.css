@@ -28,9 +28,46 @@ h2,
 h3,
 h4,
 h5,
-h6,
-.section-subtitle {
+h6 {
 	font-family: var(--font-heading);
+}
+
+h1 {
+	font-size: clamp(2.5rem, 5vw, 3rem);
+	font-weight: 800;
+}
+
+h2 {
+	font-size: clamp(2rem, 4vw, 2.5rem);
+	font-weight: 700;
+}
+
+h3 {
+	font-size: clamp(1.5rem, 2.5vw, 1.75rem);
+	font-weight: 700;
+}
+
+h4,
+h5,
+h6 {
+	font-size: clamp(1.125rem, 2vw, 1.375rem);
+	font-weight: 600;
+}
+
+.section-label {
+	font-size: 0.8125rem;
+	font-weight: 600;
+}
+
+.text-supporting,
+.contact-status {
+	font-size: 0.875rem;
+	font-weight: 400;
+}
+
+label {
+	font-size: 0.875rem;
+	font-weight: 500;
 }
 
 .full-screen {
@@ -48,6 +85,8 @@ h6,
 
 .nav-link {
 	color: var(--brand-white);
+	font-size: 0.9375rem;
+	font-weight: 500;
 }
 
 .nav-link:hover,
@@ -119,6 +158,11 @@ footer a:hover {
 
 /* Presentación y secciones principales */
 
+.btn {
+	--bs-btn-font-size: 1rem;
+	--bs-btn-font-weight: 600;
+}
+
 .btn-light {
 	--bs-btn-color: var(--brand-black);
 	--bs-btn-bg: var(--brand-white);
@@ -156,8 +200,10 @@ footer a:focus-visible,
 }
 
 .hero-title {
-	font-size: 8cqi;
-	white-space: nowrap;
+	font-size: clamp(3rem, 8cqi, 4rem);
+	letter-spacing: -0.035em;
+	overflow-wrap: anywhere;
+	text-wrap: balance;
 }
 
 .accent-text {
@@ -165,14 +211,18 @@ footer a:focus-visible,
 }
 
 .section-title {
-	font-weight: 800;
 	letter-spacing: -0.02em;
 }
 
 .section-subtitle {
 	color: var(--brand-pale);
 	max-width: 780px;
-	font-weight: 500;
+	font-size: clamp(1.125rem, 2vw, 1.25rem);
+	font-weight: 400;
+}
+
+.hero .section-subtitle {
+	max-width: none;
 }
 
 /* Tarjetas e iconos */
