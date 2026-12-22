@@ -1,3 +1,5 @@
+import { initFooterContact } from "./footer-contact.js";
+
 async function loadPartial(target) {
 	const source = target.dataset.include;
 
@@ -23,4 +25,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 			console.error(result.reason);
 		}
 	}
+
+	initFooterContact();
 });

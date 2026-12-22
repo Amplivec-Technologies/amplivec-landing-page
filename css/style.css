@@ -62,8 +62,33 @@ footer a:hover {
 	color: var(--brand-accent);
 }
 
-.footer-email:hover {
-	text-decoration: none;
+.footer-email {
+	--bs-btn-color: var(--brand-pale);
+	--bs-btn-hover-color: var(--brand-accent);
+	--bs-btn-active-color: var(--brand-accent);
+}
+
+.feedback-dialog {
+	max-width: min(28rem, calc(100% - 2rem));
+	color: var(--brand-white);
+	background: var(--brand-dark);
+	border: 1px solid var(--brand-cloud);
+	box-shadow: 0 1rem 2rem var(--brand-shadow);
+}
+
+.feedback-dialog::backdrop {
+	background: var(--brand-smoke);
+}
+
+.feedback-dialog .btn-light:focus-visible {
+	outline-color: var(--brand-white);
+	box-shadow: none;
+}
+
+.feedback-dialog .btn-light:focus-visible:not(:hover) {
+	color: var(--bs-btn-color);
+	background-color: var(--bs-btn-bg);
+	border-color: var(--bs-btn-border-color);
 }
 
 /* Presentación y secciones principales */
@@ -81,6 +106,7 @@ footer a:hover {
 }
 
 .btn-light:focus-visible,
+.footer-email:focus-visible,
 .product-link:focus-visible,
 .contact-form .form-check-input:focus-visible,
 .contact-legal a:focus-visible,
